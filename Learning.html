@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .responsive-iframe{
+            width : 100%;
+            aspect-ratio: 16 /9;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <iframe class ="responsive-iframe" src="https://www.youtube.com/embed/pQgxiQAMTTo?si=2i40TL0qc-Ary8n5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; muted; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<script>
+    document.addEventListener('keydown',function(event){
+        if(event.key === 'Escape' || event.keyCode === 27){
+            window.location.href ='Learn.html'
+        }
+    })
+</script>
+</body>
+</html>

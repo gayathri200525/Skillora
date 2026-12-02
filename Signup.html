@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Form</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #009879;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .signup-container {
+            background-color: white;
+            width: 80%;
+            max-width: 920px;
+            padding: 70px 60px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 42px;
+            color: #111;
+            margin-bottom: 80px;
+        }
+
+        input {
+            display: block;
+            width: 100%;
+            padding: 25px 35px;
+            margin-bottom: 35px;
+            border: 2px solid #e5e5e5;
+            border-radius: 10px;
+            font-size: 24px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #009879;
+        }
+
+        input::placeholder {
+            color: #999;
+        }
+
+        button {
+            width: 100%;
+            padding: 25px;
+            background-color: #009879;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+
+        button:hover {
+            background-color: #007f67;
+        }
+
+        p {
+            margin-top: 55px;
+            font-size: 22px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        a {
+            color: #009879;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+        .hii{
+            text-decoration: none;
+            color: wheat;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="signup-container">
+
+        <h1>Signup</h1>
+
+        <form>
+            <input type="email" placeholder="Enter your email" required>
+
+            <input type="password" placeholder="Create a password" required>
+
+            <input type="password" placeholder="Confirm your password" required>
+
+            <button type="button" class="login-btn" onclick="signup()">
+            <a href="Login.html"class="hii">signup</a>
+            </button>
+        </form>
+
+        <p>
+            Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+
+    </div>
+<script>
+    function signup(){
+    window.location.href="Login.html";
+}
+</script>
+</body>
+</html>
